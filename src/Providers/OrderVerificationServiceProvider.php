@@ -32,6 +32,12 @@ class OrderVerificationServiceProvider extends ServiceProvider
         $this->setNamespace('plugins/jihadlabs-order-verification')
             ->loadAndPublishViews()->loadMigrations()->loadRoutes(['web']);
 
+        try {
+            $this->app->make(GeoLocator::class)->ensureDatabase();
+        } catch (Throwable $exception) {
+            Log::warning('Bundled GeoIP database unavailable', ['type' => get_class($exception)]);
+        }
+
         $this->app->make(\JihadLabs\OrderVerification\Services\SectorOrigins::class)
             ->register(config('jihadlabs-order-verification.adapters', []));
 
