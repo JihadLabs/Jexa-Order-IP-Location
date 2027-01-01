@@ -1,0 +1,8 @@
+{
+    "name": "jihadlabs/order-verification",
+    "type": "library",
+    "license": "proprietary",
+    "require": { "php": "^8.2", "maxmind-db/reader": "^1.13" },
+    "autoload": { "psr-4": { "JihadLabs\\OrderVerification\\": "src/" } },
+    "config": { "allow-plugins": false, "sort-packages": true }
+}

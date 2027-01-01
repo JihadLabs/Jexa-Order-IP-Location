@@ -1,0 +1,58 @@
+JIHADLABS PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026-2027 JihadLabs. All rights reserved.
+
+IMPORTANT: This license applies only to original software code and materials
+owned by JihadLabs in this repository. It does not apply to third-party
+libraries, datasets, trademarks, or other materials, which remain subject to
+their respective licenses and terms.
+
+1. OWNERSHIP
+The original JihadLabs source code in this plugin is proprietary. No ownership
+rights are transferred by providing or downloading a copy.
+
+2. PERMITTED USE
+Unless JihadLabs provides separate written permission, the recipient may use a
+copy solely to evaluate the plugin and/or operate it on a website for which the
+recipient is authorized to install it, subject to any purchase, subscription,
+service, or other agreement applicable to that copy.
+
+3. RESTRICTIONS
+Except where applicable law expressly permits otherwise, and except for
+third-party components governed by their own licenses, the recipient may not:
+(a) redistribute, resell, sublicense, publish, or make the JihadLabs plugin
+    source code available to third parties;
+(b) remove or alter copyright, ownership, or attribution notices;
+(c) create and distribute derivative works based on the proprietary code; or
+(d) use the JihadLabs name or branding to imply endorsement or affiliation
+    without written permission.
+
+4. THIRD-PARTY MATERIALS
+The bundled DB-IP Lite database and MaxMind DB Reader dependency are not
+licensed by this document. Their separate license terms, attribution and
+redistribution requirements must be followed. Refer to the repository README
+and the license files distributed with those components.
+
+5. NO WARRANTY
+To the maximum extent permitted by law, the software is provided "AS IS",
+without warranties or conditions of any kind, express or implied. The user is
+responsible for testing the plugin in their own environment and maintaining
+appropriate backups, security controls and privacy compliance.
+
+6. LIMITATION OF LIABILITY
+To the maximum extent permitted by law, JihadLabs is not liable for indirect,
+incidental, special, consequential, or punitive damages, or loss of data,
+profits, business, or goodwill arising from use of the software.
+
+7. TERMINATION
+The permissions granted under this license terminate automatically if the
+recipient materially breaches these terms. Sections concerning ownership,
+restrictions, warranty, liability and third-party materials survive termination.
+
+8. GOVERNING LAW
+Any governing law or jurisdiction will be determined by a separate written
+agreement between JihadLabs and the recipient. Nothing in this document limits
+rights that cannot lawfully be excluded.
+
+For commercial licensing, redistribution permission, or other written
+permissions, contact the JihadLabs publisher through its official channel.
